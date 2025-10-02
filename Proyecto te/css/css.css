@@ -1,0 +1,100 @@
+.padre {
+    background-color: blanchedalmond;
+    display: grid;
+    grid-template-columns: 7fr 2fr;
+    grid-template-rows: auto 1fr auto;
+    gap: 10px;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.padre .menu {
+    background-color: #333333;
+    color: white; 
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+}
+
+.padre .contenido {
+    background-color: #333333;
+    color: white; 
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    overflow: auto;
+    padding: 1rem;
+}
+
+.padre .ads {
+    background-color: #333333;
+    color: white; 
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    overflow: auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.padre .ads img {
+    width: 100%;
+    height: auto;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.padre .pie {
+    background-color: #333333;
+    color: white; 
+    grid-column: 1 / 3;
+    grid-row: 3 / 4;
+}
+
+.carousel-item img {
+  width: 100%;     
+  height: 480px;   
+  object-fit: cover;
+}
+
+.navbar {
+  min-height: 94px; 
+  align-items: center;
+}
+
+.card {
+  display: inline-block;   
+  vertical-align: top;     
+  margin: 10px;
+  color: black;         
+}
+.card img {
+  width: 100%;          
+  height: 200px;        
+  object-fit: cover;    
+}
+
+.tit {
+    margin-top: 15px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.video-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.video-wrapper iframe {
+  width: 560px;
+  height: 315px;
+  max-width: 100%;
+  border-radius: 12px;
+}
+.texts{
+    text-align: left;
+}
+.ata{
+    background-color: gray;
+    text-align: left;
+}

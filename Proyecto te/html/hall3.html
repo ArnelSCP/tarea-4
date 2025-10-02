@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/css.css">
+</head>
+<body>
+    <div class="padre" claas="container-fluid">
+        <div class="menu" class="container-fluid">
+            <nav class="navbar navbar-expand-lg bg-light">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Menú</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link" href="../1.html">Principal</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Todos santos
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="./tods1.html">Historia</a></li>
+                                    <li><a class="dropdown-item" href="./tods2.html">Costumbres</a></li>
+                                    <li><a class="dropdown-item" href="./tods3.html">Gastronomia</a></li>
+                                    <li><a class="dropdown-item" href="./tods4.html">Mitos</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Halloween
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="./hall1.html">Historia</a></li>
+                                    <li><a class="dropdown-item" href="./hall2.html">Costumbres</a></li>
+                                    <li><a class="dropdown-item" href="./hall3.html">Gastronomia</a></li>
+                                    <li><a class="dropdown-item" href="./hall4.html">Disfraces</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./contacto.html">Contacto</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="contenido" class="container-fluid">
+            <h1 class="tit">Gastronomia de Halloween</h1>
+            <div class="card mb-3">
+                <img src="../img/hal3.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Esta es...</h5>
+                    <p class="card-text">La Gastronomia más vista en epoca de Halloween</p>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#halloweenModal">
+                    Ver gastronomía de Halloween
+                    </button>
+                    <div class="modal" id="halloweenModal" tabindex="-1">
+                        <div class="modal-dialog modal-lg">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title">Gastronomía de Halloween</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <div class="row row-cols-1 row-cols-md-3 g-4">
+                                        <div class="col">
+                                            <div class="card">
+                                                <img src="../img/ph1.jpg" class="card-img-top" alt="Calabaza rellena">
+                                                    <div class="card-body">
+                                                        <h5 class="card-title">Calabaza Rellena</h5>
+                                                        <p class="card-text">Se prepara una calabaza con rellenos dulces o salados, a veces decorada con formas de Halloween.</p>
+                                                    </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col">
+                                            <div class="card">
+                                                <img src="../img/ph2.jpg" class="card-img-top" alt="Galletas temáticas">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Galletas Temáticas</h5>
+                                                    <p class="card-text">Galletas decoradas con fantasmas, calabazas, brujas o murciélagos, usando glaseado de colores.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col">
+                                            <div class="card">
+                                                <img src="../img/ph3.jpeg" class="card-img-top" alt="Manzanas con caramelo">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Manzanas con Caramelo</h5>
+                                                    <p class="card-text">Manzanas bañadas en caramelo o chocolate, a veces decoradas con chispas, figuras de miedo o chocolate blanco.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col">
+                                            <div class="card">
+                                                <img src="../img/ph4.png" class="card-img-top" alt="Panes fantasma">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Panes de Fantasma</h5>
+                                                    <p class="card-text">Panecillos o bollos decorados con forma de fantasmas o calaveras, típicos para acompañar bebidas calientes.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col">
+                                            <div class="card">
+                                                <img src="../img/ph5.webp" class="card-img-top" alt="Cupcakes terror">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Cupcakes de Terror</h5>
+                                                    <p class="card-text">Pequeños pasteles decorados con motivos de Halloween, como arañas, murciélagos y ojos de azúcar.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col">
+                                            <div class="card">
+                                                <img src="../img/ph6.webp" class="card-img-top" alt="Bebidas especiales">
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Bebidas Especiales</h5>
+                                                    <p class="card-text">Bebidas decoradas con colores temáticos, como jugos rojos simulando sangre o cócteles con humo de hielo seco.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="ads" class="container-fluid">
+            <h2>GAA</h2>
+        </div>
+        <div class="pie" class="container-fluid">
+            <footer class="bg-dark text-white text-center p-3">
+                <p>© 2025 Realizado por Arnel Sebastian Castel Parra</p>
+                <a href="https://facebook.com" class="text-white mx-2"><i class="bi bi-facebook"></i></a>
+                <a href="https://instagram.com" class="text-white mx-2"><i class="bi bi-instagram"></i></a>
+            </footer>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
